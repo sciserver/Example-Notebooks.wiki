@@ -1,3 +1,2 @@
-# Installing Example Notebooks 
-The page describes how to install the Example Notebooks in your SciServer Compute container.
+The page describes how to install Example Notebooks in your SciServer Compute container.
 
