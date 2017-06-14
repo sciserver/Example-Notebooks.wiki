@@ -1,0 +1,1 @@
+This page hold Answers to Frequently Asked Questions
