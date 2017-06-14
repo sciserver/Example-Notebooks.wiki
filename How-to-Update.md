@@ -1,1 +1,1 @@
-This page describes how to update Example Notebooks.
+[Add detailed walkthrough of updating Example Notebooks, with screenshots.]
